@@ -7,13 +7,13 @@ I build reliable software through test automation, software development, and app
 ## Skills
 
 **QA & Testing**  
-Appium · Robot Framework · UiAutomator2 · XCUITest · Qase · Postman · REST API Testing
+Appium · Playwright · Robot Framework · UiAutomator2 · XCUITest · Qase · Postman · REST API Testing
 
 **Software Engineering**  
 Laravel · PHP · Next.js · React · TypeScript · JavaScript · Node.js · Kotlin · MySQL · PostgreSQL · Firebase
 
 **Machine Learning & Computer Vision**  
-Python · TensorFlow · Scikit-learn · OpenCV · MediaPipe · Flask
+Python · TensorFlow · Scikit-learn · OpenCV · MediaPipe · Flask · CNN
 
 **Tools & Platforms**  
 Git · GitHub Actions · Google Colab · Render
